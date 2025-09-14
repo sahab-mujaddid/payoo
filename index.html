@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#f4f5f7] h-[100vh] flex flex-col justify-center items-center">
+  <div class="h-[130px] w-[300px] bg-[url(./assets/bg.png)] bg-cover flex justify-center items-center">
+    <img src="./assets/Group.png" alt="">
+  </div>
+  <form class=" w-[350px] border-2 border-red 500 bg-white rounded-2xl p-5">
+    <div>
+      <label for="items-center">
+        Mobile number
+      </label>
+      <br>
+     <input type="text" placeholder="Enter your number" id="mobile-number" class="input bg-[#f4f5f7]" />
+
+    </div>
+    <div class="mt-5">
+      <label for="">
+        4 Digit pin
+      </label>
+      <br>
+     <input type="text" placeholder="Enter 4 digit pin" id="pin-number" class="input bg-[#f4f5f7]" />
+
+    </div>
+    <button class="btn btn-active btn-primary w-full mt-5 rounded-3xl" id="loginbutton">Primary</button>
+  </form>
+  <script src="./script.js"></script>
+</body>
+</html>
